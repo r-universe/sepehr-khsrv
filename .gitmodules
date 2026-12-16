@@ -1,5 +1,7 @@
 [submodule ".registry"]
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
 	branch = HEAD
+[submodule "Hozo"]
+	path = Hozo
+	url = https://github.com/sepehr-khsrv/hozo
